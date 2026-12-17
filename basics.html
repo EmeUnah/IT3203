@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Website header -->
+    <header>
+        <h1>HTTP: The Language of the Web</h1>
+        <p>Understanding how the web communicates</p>
+    </header>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="basics.html">HTTP Basics</a>
+        <a href="history.html">HTTP Evolution</a>
+        <a href="concepts.html">Key Concepts</a>
+        <a href="references.html">References</a>
+        <a href="about.html">About Me</a>
+    </nav>
+
+    <main>
+        <h1>HTTP Basics</h1>
+
+        <!-- Introduction to HTTP -->
+        <section>
+            <h2>What is HTTP?</h2>
+            <p>
+                HTTP stands for HyperText Transfer Protocol.
+                It is a set of rules that allows web browsers
+                and servers to communicate and exchange information.
+                This information can include web pages, images,
+                videos, and other types of data.
+            </p>
+
+            <p>
+                HTTP is a stateless protocol, meaning each
+                request is treated independently. Websites use
+                cookies and sessions to remember information
+                such as login details and shopping carts.
+            </p>
+
+            <div class="highlight">
+                Think of HTTP like ordering food at a restaurant.
+                The customer makes a request, and the kitchen
+                responds by providing the requested meal.
+                A browser and web server communicate in a
+                similar way.
+            </div>
+        </section>
+
+        <!-- Grid layout for requests and responses -->
+        <section>
+            <h2>Requests and Responses</h2>
+<figure>
+    <img src="images/http-request.svg"
+         alt="Diagram showing HTTP requests and responses between a client and web server">
+    <figcaption>
+        Figure 1: HTTP communication between a client and server.
+    </figcaption>
+</figure>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>HTTP Request</h3>
+                    <p>
+                        A request is sent by a client to a server
+                        asking for a resource or submitting data.
+                    </p>
+                    <ul>
+                        <li>Request method</li>
+                        <li>Resource path</li>
+                        <li>Headers</li>
+                        <li>Optional message body</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>HTTP Response</h3>
+                    <p>
+                        A response is sent by the server after
+                        processing the client's request.
+                    </p>
+                    <ul>
+                        <li>HTTP version</li>
+                        <li>Status code</li>
+                        <li>Headers</li>
+                        <li>Optional response body</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table of common HTTP methods -->
+        <section>
+            <h2>Common HTTP Methods</h2>
+
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>Retrieves information from a server.</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>Submits data to be processed.</td>
+                </tr>
+                <tr>
+                    <td>PUT</td>
+                    <td>Creates or replaces a resource.</td>
+                </tr>
+                <tr>
+                    <td>DELETE</td>
+                    <td>Removes a resource.</td>
+                </tr>
+                <tr>
+                    <td>HEAD</td>
+                    <td>Retrieves response headers without the body.</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Table of HTTP status codes -->
+        <section>
+            <h2>HTTP Status Codes</h2>
+
+            <p>
+                Status codes tell the browser whether a request
+                was successful or if a problem occurred.
+            </p>
+
+            <table>
+                <tr>
+                    <th>Code</th>
+                    <th>Meaning</th>
+                </tr>
+                <tr>
+                    <td>200</td>
+                    <td>OK - The request was successful.</td>
+                </tr>
+                <tr>
+                    <td>301</td>
+                    <td>Moved Permanently - The resource has a new URL.</td>
+                </tr>
+                <tr>
+                    <td>403</td>
+                    <td>Forbidden - Access is denied.</td>
+                </tr>
+                <tr>
+                    <td>404</td>
+                    <td>Not Found - The resource does not exist at that address.</td>
+                </tr>
+                <tr>
+                    <td>500</td>
+                    <td>Internal Server Error - A server problem occurred.</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Ordered list explaining a website visit -->
+        <section>
+            <h2>What Happens When You Visit a Website?</h2>
+
+            <ol>
+                <li>The user enters a website URL.</li>
+                <li>DNS finds the server's IP address.</li>
+                <li>The browser establishes a connection.</li>
+                <li>The browser sends an HTTP request.</li>
+                <li>The server returns an HTTP response.</li>
+                <li>The browser loads and displays the webpage.</li>
+            </ol>
+        </section>
+    </main>
+
+    <!-- Class project information -->
+    <footer>
+        <p>Created by Emediong Unah</p>
+        <p>
+            This website is a class project for
+            <a href="https://ksuweb.github.io/IT3203/">
+                IT 3203 Introduction to Web Development
+            </a>
+            at Kennesaw State University.
+        </p>
+    </footer>
+
+</body>
+</html>

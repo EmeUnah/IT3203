@@ -1,0 +1,33 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320">
+
+    <rect width="800" height="320" fill="#f0f4f8"/>
+
+    <text x="400" y="40" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#183153">
+        HTTP Request and Response
+    </text>
+
+    <!-- Client -->
+    <rect x="40" y="100" width="190" height="150" rx="10" fill="#183153"/>
+    <rect x="65" y="120" width="140" height="80" rx="5" fill="white"/>
+    <rect x="120" y="200" width="30" height="15" fill="white"/>
+    <text x="135" y="235" text-anchor="middle" font-family="Arial" font-size="18" fill="white">Client</text>
+
+    <!-- Server -->
+    <rect x="570" y="100" width="190" height="150" rx="10" fill="#183153"/>
+    <rect x="600" y="120" width="130" height="25" rx="4" fill="white"/>
+    <rect x="600" y="155" width="130" height="25" rx="4" fill="white"/>
+    <rect x="600" y="190" width="130" height="25" rx="4" fill="white"/>
+    <text x="665" y="235" text-anchor="middle" font-family="Arial" font-size="18" fill="white">Web Server</text>
+
+    <!-- Request arrow -->
+    <line x1="250" y1="145" x2="550" y2="145" stroke="#285680" stroke-width="4"/>
+    <polygon points="550,145 535,135 535,155" fill="#285680"/>
+    <text x="400" y="130" text-anchor="middle" font-family="Arial" font-size="18" fill="#183153">HTTP Request</text>
+
+    <!-- Response arrow -->
+    <line x1="550" y1="205" x2="250" y2="205" stroke="#285680" stroke-width="4"/>
+    <polygon points="250,205 265,195 265,215" fill="#285680"/>
+    <text x="400" y="190" text-anchor="middle" font-family="Arial" font-size="18" fill="#183153">HTTP Response</text>
+
+</svg>

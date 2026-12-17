@@ -1,0 +1,172 @@
+
+/* General website appearance */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website header */
+header {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navigation menu using Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #285680;
+    padding: 10px;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+/* Navigation hover effect */
+nav a:hover {
+    background-color: #ffffff;
+    color: #183153;
+}
+
+/* Main content area */
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+/* Content sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #183153;
+    border-bottom: 2px solid #91b5d6;
+    padding-bottom: 8px;
+}
+
+/* ID selector for homepage introduction */
+#introduction {
+    border-left: 5px solid #285680;
+}
+
+/* Class selector for highlighted information */
+.highlight {
+    background-color: #e3edf7;
+    padding: 15px;
+    border-left: 4px solid #285680;
+}
+
+/* Grid layout for information cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: #f0f4f8;
+    padding: 20px;
+    border: 1px solid #d5dce5;
+}
+
+/* Links */
+a {
+    color: #285680;
+}
+
+a:hover {
+    color: #c46b25;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #285680;
+    color: white;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Website footer */
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #b9d9ff;
+}
+
+/* Image and caption styling */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img {
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555555;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 600px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
