@@ -347,3 +347,328 @@ figcaption {
         width: 100%;
     }
 }
+
+
+/* ========================================
+   Milestone 3 - Responsive Web Design
+   ======================================== */
+
+/* Prevent padding from increasing element widths */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    line-height: 1.6;
+}
+
+main {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Flexible images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent long links from overflowing */
+p, li, td, a {
+    overflow-wrap: anywhere;
+}
+
+/* Flexible navigation */
+nav {
+    flex-wrap: wrap;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 900px) {
+
+    main {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .card-grid {
+        gap: 15px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    nav a {
+        padding: 12px 15px;
+    }
+}
+
+/* Smartphone screens */
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-width: 0;
+        padding: 15px;
+    }
+
+    nav a {
+        padding: 12px;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+
+/* Milestone 3 - Responsive Navigation Menu */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/* Hide the menu button on larger screens */
+.menu-toggle {
+    display: none;
+}
+
+.nav-links a {
+    text-align: center;
+}
+
+/* Mobile navigation */
+@media screen and (max-width: 600px) {
+
+    nav {
+        display: block;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 48px;
+        padding: 12px;
+        background-color: #285680;
+        color: white;
+        border: none;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .menu-toggle:hover {
+        background-color: #183153;
+    }
+
+    /* Hide navigation links when menu is closed */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+    }
+
+    /* Show links when menu is opened */
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        min-height: 48px;
+        padding: 14px;
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+}
+
+/* Keyboard accessibility */
+.menu-toggle:focus-visible,
+.nav-links a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -4px;
+}
+
+
+/* Milestone 3 - Responsive Tables and Images */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+figure {
+    max-width: 100%;
+    margin: 20px 0;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 600px) {
+
+    .table-container table {
+        min-width: 400px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    figcaption {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    figure {
+        margin: 15px 0;
+    }
+}
+
+/* Improve mobile table readability */
+@media screen and (max-width: 600px) {
+
+    .table-container table {
+        table-layout: auto;
+    }
+
+    .table-container th,
+    .table-container td {
+        overflow-wrap: normal;
+        word-break: normal;
+    }
+
+    .table-container th:first-child,
+    .table-container td:first-child {
+        white-space: nowrap;
+    }
+
+    .table-container table:has(th:nth-child(3)) th:nth-child(2),
+    .table-container table:has(th:nth-child(3)) td:nth-child(2) {
+        white-space: nowrap;
+    }
+}
+
+/* Milestone 3 - Mobile-Friendly Quiz */
+
+.question label {
+    min-height: 48px;
+}
+
+.question input[type="radio"],
+.question input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.quiz-buttons button {
+    min-height: 48px;
+}
+
+@media screen and (max-width: 600px) {
+
+    #timer {
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .question {
+        width: 100%;
+        min-width: 0;
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .question legend {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .question label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 8px;
+        font-size: 16px;
+    }
+
+    .question input[type="radio"],
+    .question input[type="checkbox"] {
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .question input[type="text"] {
+        width: 100%;
+        max-width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    .quiz-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .quiz-buttons button {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .result-summary,
+    .question-result {
+        padding: 15px;
+        overflow-wrap: anywhere;
+    }
+}

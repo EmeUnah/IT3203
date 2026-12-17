@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>References and Resources</title>
     <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
 </head>
 <body>
 
@@ -16,7 +17,17 @@
     </header>
 
     <!-- Main navigation menu -->
-    <nav>
+    
+<!-- Responsive navigation menu -->
+<nav aria-label="Main navigation">
+
+    <button id="menuToggle" class="menu-toggle"
+        type="button" aria-expanded="false"
+        aria-controls="navLinks">
+        <span id="menuIcon" aria-hidden="true">☰</span> Menu
+    </button>
+
+    <div id="navLinks" class="nav-links">
         <a href="index.html">Home</a>
         <a href="basics.html">HTTP Basics</a>
         <a href="history.html">HTTP Evolution</a>
@@ -24,7 +35,10 @@
         <a href="references.html">References</a>
         <a href="about.html">About Me</a>
         <a href="quiz.html">Quiz</a>
-    </nav>
+    </div>
+
+</nav>
+
 
     <main>
         <h1>References and Resources</h1>
@@ -243,6 +257,72 @@
         <a href="quiz.html">HTTP Knowledge Quiz</a>
         to check your understanding.</p>
 </section>
+
+<!-- Milestone 3 - Additional Research References -->
+
+<section>
+    <h2>Modern HTTP, Security and Performance</h2>
+
+    <p>The following resources provide additional
+    information about modern web communication,
+    security and website performance.</p>
+
+    <ul>
+        <li>
+            <a href="https://www.rfc-editor.org/rfc/rfc9000">
+                RFC 9000 - QUIC Transport Protocol
+            </a>
+            <p>Explains how QUIC provides secure
+            and efficient network communication.</p>
+        </li>
+
+        <li>
+            <a href="https://www.rfc-editor.org/rfc/rfc8446">
+                RFC 8446 - TLS 1.3
+            </a>
+            <p>Describes the security protocol used
+            to protect transmitted information.</p>
+        </li>
+
+        <li>
+            <a href="https://www.rfc-editor.org/rfc/rfc9111">
+                RFC 9111 - HTTP Caching
+            </a>
+            <p>Explains how HTTP caching reduces
+            unnecessary network requests.</p>
+        </li>
+
+        <li>
+            <a href="https://developer.chrome.com/docs/devtools/network/">
+                Chrome Developer Tools - Network Guide
+            </a>
+            <p>Provides practical instructions for
+            observing HTTP requests and responses.</p>
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Recommended Learning Path</h2>
+
+    <p>New learners can use this website in the
+    following order to develop their understanding
+    of HTTP.</p>
+
+    <ol>
+        <li><a href="index.html">Introduction to HTTP</a></li>
+        <li><a href="basics.html">Learn HTTP Basics</a></li>
+        <li><a href="history.html">Explore HTTP Evolution</a></li>
+        <li><a href="concepts.html">Review Key Concepts</a></li>
+        <li><a href="references.html">Explore Research Resources</a></li>
+        <li><a href="quiz.html">Complete the Knowledge Quiz</a></li>
+    </ol>
+
+    <p>This learning path combines research,
+    practical examples and interactive assessment
+    to help students understand how the web works.</p>
+</section>
+
     </main>
 
     <!-- Class project information -->

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTTP Basics</title>
     <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
 </head>
 <body>
 
@@ -16,7 +17,17 @@
     </header>
 
     <!-- Main navigation menu -->
-    <nav>
+    
+<!-- Responsive navigation menu -->
+<nav aria-label="Main navigation">
+
+    <button id="menuToggle" class="menu-toggle"
+        type="button" aria-expanded="false"
+        aria-controls="navLinks">
+        <span id="menuIcon" aria-hidden="true">☰</span> Menu
+    </button>
+
+    <div id="navLinks" class="nav-links">
         <a href="index.html">Home</a>
         <a href="basics.html">HTTP Basics</a>
         <a href="history.html">HTTP Evolution</a>
@@ -24,7 +35,9 @@
         <a href="references.html">References</a>
         <a href="about.html">About Me</a>
         <a href="quiz.html">Quiz</a>
-    </nav>
+    </div>
+
+</nav>
 
     <main>
         <h1>HTTP Basics</h1>
@@ -100,7 +113,7 @@
         <!-- Table of common HTTP methods -->
         <section>
             <h2>Common HTTP Methods</h2>
-
+<div class="table-container">
             <table>
                 <tr>
                     <th>Method</th>
@@ -127,6 +140,7 @@
                     <td>Retrieves response headers without the body.</td>
                 </tr>
             </table>
+            </div>
         </section>
 
         <!-- Table of HTTP status codes -->
@@ -137,7 +151,7 @@
                 Status codes tell the browser whether a request
                 was successful or if a problem occurred.
             </p>
-
+<div class="table-container">
             <table>
                 <tr>
                     <th>Code</th>
@@ -164,6 +178,7 @@
                     <td>Internal Server Error - A server problem occurred.</td>
                 </tr>
             </table>
+            </div>
         </section>
 
         <!-- Ordered list explaining a website visit -->
@@ -221,6 +236,115 @@
         <a href="quiz.html">Take the HTTP Knowledge Quiz.</a>
     </p>
 </section>
+
+<!-- Milestone 3 - Real-World Applications -->
+
+<section>
+    <h2>HTTP in Everyday Life</h2>
+
+    <p>HTTP is used in many everyday activities.
+    Whenever people access online services, their
+    devices often communicate with servers using
+    HTTP or HTTPS.</p>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>Online Shopping</h3>
+            <p>HTTP retrieves product information,
+            images and prices. HTTPS helps protect
+            personal and payment information during
+            online transactions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Social Media</h3>
+            <p>Social media platforms use HTTP to
+            retrieve posts, upload pictures and
+            exchange information with servers.</p>
+        </div>
+
+        <div class="card">
+            <h3>Video Streaming</h3>
+            <p>Streaming services can use HTTP to
+            deliver video segments to users as
+            they watch online content.</p>
+        </div>
+
+        <div class="card">
+            <h3>Online Education</h3>
+            <p>Educational platforms use HTTP to
+            deliver course materials, submit
+            assignments and display grades.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Understanding HTTP Performance</h2>
+
+    <p>Website performance depends on several
+    factors, including internet connection speed,
+    server response time and the amount of data
+    being transferred.</p>
+
+    <h3>How Websites Improve Performance</h3>
+
+    <ul>
+        <li><strong>Caching:</strong> Stores reusable
+        resources to reduce repeated downloads.</li>
+
+        <li><strong>Compression:</strong> Reduces
+        the amount of data being transferred.</li>
+
+        <li><strong>Multiplexing:</strong> Allows
+        multiple streams of information to share
+        a connection in HTTP/2 and HTTP/3.</li>
+
+        <li><strong>Image Optimization:</strong>
+        Reduces image file sizes while maintaining
+        acceptable visual quality.</li>
+    </ul>
+
+    <p>These techniques can improve loading times
+    and reduce data usage, especially for people
+    using smartphones and slower internet
+    connections.</p>
+</section>
+
+<section>
+    <h2>Explore HTTP Yourself</h2>
+
+    <p>Modern web browsers include developer tools
+    that allow users to observe HTTP communication
+    in real time.</p>
+
+    <ol>
+        <li>Open a website in Google Chrome.</li>
+        <li>Press Ctrl + Shift + I to open
+        Developer Tools.</li>
+        <li>Select the Network tab.</li>
+        <li>Refresh the webpage.</li>
+        <li>Observe the requests, status codes
+        and resources being downloaded.</li>
+    </ol>
+
+    <p>This activity demonstrates how browsers
+    communicate with web servers and helps connect
+    HTTP concepts to real-world web development.</p>
+
+    <p>Additional resource:
+        <a href="https://developer.chrome.com/docs/devtools/network/">
+            Chrome Developer Tools - Network Guide
+        </a>
+    </p>
+
+    <p>Ready to test your understanding?
+        <a href="quiz.html">Take the HTTP Knowledge Quiz.</a>
+    </p>
+</section>
+
     </main>
 
     <!-- Class project information -->

@@ -1,3 +1,27 @@
+
+// Milestone 3 - Responsive navigation menu
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+const menuIcon = document.getElementById("menuIcon");
+
+if (menuToggle && navLinks && menuIcon) {
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = navLinks.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuIcon.textContent = isOpen ? "✕" : "☰";
+
+    });
+
+}
+
+// Only run the quiz code on the quiz page
+if (document.getElementById("quizForm")) {
+
 // Get the quiz form and page elements
 const quizForm = document.getElementById("quizForm");
 const timer = document.getElementById("timer");
@@ -244,4 +268,4 @@ resetButton.addEventListener("click", function() {
 });
 
 // Start the timer when the page loads
-startTimer();
+startTimer();}

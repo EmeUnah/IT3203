@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTTP Evolution</title>
     <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
 </head>
 <body>
 
@@ -16,7 +17,17 @@
     </header>
 
     <!-- Main navigation menu -->
-    <nav>
+    
+<!-- Responsive navigation menu -->
+<nav aria-label="Main navigation">
+
+    <button id="menuToggle" class="menu-toggle"
+        type="button" aria-expanded="false"
+        aria-controls="navLinks">
+        <span id="menuIcon" aria-hidden="true">☰</span> Menu
+    </button>
+
+    <div id="navLinks" class="nav-links">
         <a href="index.html">Home</a>
         <a href="basics.html">HTTP Basics</a>
         <a href="history.html">HTTP Evolution</a>
@@ -24,7 +35,10 @@
         <a href="references.html">References</a>
         <a href="about.html">About Me</a>
         <a href="quiz.html">Quiz</a>
-    </nav>
+    </div>
+
+</nav>
+
 
     <main>
         <h1>The Evolution of HTTP</h1>
@@ -59,6 +73,7 @@
         Figure 2: The historical evolution of HTTP.
     </figcaption>
 </figure>
+<div class="table-container">
             <table>
                 <tr>
                     <th>Version</th>
@@ -91,6 +106,7 @@
                     <td>Uses QUIC for improved connection performance.</td>
                 </tr>
             </table>
+            </div>
         </section>
 
         <!-- Modern HTTP versions -->
@@ -252,6 +268,115 @@
         </a>.
     </p>
 </section>
+
+<!-- Milestone 3 - Expanded HTTP Research -->
+
+<section>
+    <h2>Modern HTTP and QUIC Technology</h2>
+
+    <p>HTTP/3 introduces an important change in how
+    information travels across the internet. Unlike
+    HTTP/2, which uses TCP, HTTP/3 uses a transport
+    protocol called QUIC that operates over UDP.</p>
+
+    <p>QUIC is designed to reduce connection delays
+    and improve reliability when network conditions
+    change. This is especially useful for people
+    using smartphones and wireless networks.</p>
+
+    <h3>Benefits of HTTP/3</h3>
+
+    <ul>
+        <li>Faster connection establishment.</li>
+        <li>Reduced delays caused by lost packets
+        affecting unrelated data streams.</li>
+        <li>Built-in encryption using TLS 1.3.</li>
+        <li>Better support for switching between
+        Wi-Fi and cellular networks.</li>
+    </ul>
+
+    <p>Learn more:
+        <a href="https://www.rfc-editor.org/rfc/rfc9114">
+            RFC 9114 - HTTP/3 Standard
+        </a>
+    </p>
+</section>
+
+<section>
+    <h2>HTTP Security and Privacy</h2>
+
+    <p>As the internet became more important for
+    banking, shopping and communication, protecting
+    personal information became a major priority.
+    HTTPS combines HTTP with encryption through TLS
+    to help protect information during transmission.</p>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>Confidentiality</h3>
+            <p>Encryption helps prevent unauthorized
+            people from reading transmitted information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Integrity</h3>
+            <p>TLS helps detect whether information
+            has been changed during transmission.</p>
+        </div>
+
+        <div class="card">
+            <h3>Authentication</h3>
+            <p>Digital certificates help browsers
+            verify the identity of web servers.</p>
+        </div>
+
+        <div class="card">
+            <h3>Online Safety</h3>
+            <p>HTTPS protects connections, but users
+            must still be careful about fraudulent
+            websites and suspicious links.</p>
+        </div>
+
+    </div>
+
+    <p>Learn more:
+        <a href="https://www.rfc-editor.org/rfc/rfc8446">
+            RFC 8446 - TLS 1.3 Standard
+        </a>
+    </p>
+</section>
+
+<section>
+    <h2>The Future of HTTP</h2>
+
+    <p>The future of HTTP will continue to focus on
+    improving speed, security and reliability.
+    As more people depend on mobile devices,
+    cloud computing and connected technologies,
+    efficient web communication will become
+    increasingly important.</p>
+
+    <p>Although HTTP/3 offers several improvements,
+    older HTTP versions remain in use. The adoption
+    of newer protocols depends on browser support,
+    server infrastructure and network compatibility.</p>
+
+    <h3>Potential Areas of Development</h3>
+
+    <ul>
+        <li>More widespread adoption of HTTP/3.</li>
+        <li>Improved performance on mobile networks.</li>
+        <li>Stronger security and privacy protections.</li>
+        <li>More efficient communication for connected
+        devices and cloud applications.</li>
+    </ul>
+
+    <p>The evolution of HTTP demonstrates how
+    internet technology continues to adapt to
+    the changing needs of society.</p>
+</section>
+
     </main>
 
     <!-- Class project information -->
