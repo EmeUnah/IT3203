@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>HTTP Knowledge Quiz</h1>
+        <p>How well do you know the web?</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="basics.html">HTTP Basics</a>
+        <a href="history.html">HTTP Evolution</a>
+        <a href="concepts.html">Key Concepts</a>
+        <a href="references.html">References</a>
+        <a href="about.html">About Me</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Test Your Knowledge</h2>
+
+            <p>You've learned how HTTP works. Now let's see how much you remember!</p>
+
+            <p>Answer all 10 questions within 10 minutes.
+                You need a score of 70% or higher to pass.</p>
+
+            <p id="timer">Time Remaining: 10:00</p>
+        </section>
+
+        <form id="quizForm">
+
+            <!-- Multiple-choice questions -->
+
+            <fieldset class="question">
+                <legend>1. What is HTTP mainly used for?</legend>
+
+                <label><input type="radio" name="q1" value="a">
+                    Editing photos</label>
+
+                <label><input type="radio" name="q1" value="b">
+                    Sending information between browsers and web servers</label>
+
+                <label><input type="radio" name="q1" value="c">
+                    Charging electronic devices</label>
+
+                <label><input type="radio" name="q1" value="d">
+                    Installing computer hardware</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>2. When you visit a website, what sends the request for the webpage?</legend>
+
+                <label><input type="radio" name="q2" value="a">
+                    Your keyboard</label>
+
+                <label><input type="radio" name="q2" value="b">
+                    Your monitor</label>
+
+                <label><input type="radio" name="q2" value="c">
+                    Your web browser</label>
+
+                <label><input type="radio" name="q2" value="d">
+                    Your headphones</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>3. You click a link and see a 404 error. What does that mean?</legend>
+
+                <label><input type="radio" name="q3" value="a">
+                    The requested page could not be found</label>
+
+                <label><input type="radio" name="q3" value="b">
+                    The page loaded successfully</label>
+
+                <label><input type="radio" name="q3" value="c">
+                    Your computer needs charging</label>
+
+                <label><input type="radio" name="q3" value="d">
+                    The website is downloading an image</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>4. Which is the newest version of HTTP listed below?</legend>
+
+                <label><input type="radio" name="q4" value="a"> HTTP/1.0</label>
+                <label><input type="radio" name="q4" value="b"> HTTP/1.1</label>
+                <label><input type="radio" name="q4" value="c"> HTTP/2</label>
+                <label><input type="radio" name="q4" value="d"> HTTP/3</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>5. Why is HTTPS important when shopping online?</legend>
+
+                <label><input type="radio" name="q5" value="a">
+                    It makes products cheaper</label>
+
+                <label><input type="radio" name="q5" value="b">
+                    It helps protect your personal and payment information</label>
+
+                <label><input type="radio" name="q5" value="c">
+                    It provides free internet</label>
+
+                <label><input type="radio" name="q5" value="d">
+                    It removes delivery fees</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>6. Which HTTP method is commonly used to retrieve a webpage?</legend>
+
+                <label><input type="radio" name="q6" value="a"> DELETE</label>
+                <label><input type="radio" name="q6" value="b"> POST</label>
+                <label><input type="radio" name="q6" value="c"> GET</label>
+                <label><input type="radio" name="q6" value="d"> PUT</label>
+            </fieldset>
+
+            <!-- Fill-in-the-blank questions -->
+
+            <fieldset class="question">
+                <legend>7. Fill in the blank</legend>
+
+                <label for="q7">
+                    When an HTTP request succeeds with an OK response,
+                    the status code is _____.
+                </label>
+
+                <input type="text" id="q7" name="q7"
+                       placeholder="Enter your answer">
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>8. Fill in the blank</legend>
+
+                <label for="q8">
+                    The secure version of HTTP is called _____.
+                </label>
+
+                <input type="text" id="q8" name="q8"
+                       placeholder="Enter your answer">
+            </fieldset>
+
+            <!-- Multiple-selection questions -->
+
+            <fieldset class="question">
+                <legend>9. Which types of content can HTTP deliver to your browser?</legend>
+
+                <p>Select all that apply.</p>
+
+                <label><input type="checkbox" name="q9" value="webpages">
+                    Webpages</label>
+
+                <label><input type="checkbox" name="q9" value="images">
+                    Pictures</label>
+
+                <label><input type="checkbox" name="q9" value="videos">
+                    Videos</label>
+
+                <label><input type="checkbox" name="q9" value="electricity">
+                    Electrical power</label>
+            </fieldset>
+
+            <fieldset class="question">
+                <legend>10. Which statements about HTTP and HTTPS are true?</legend>
+
+                <p>Select all that apply.</p>
+
+                <label><input type="checkbox" name="q10" value="communication">
+                    HTTP helps browsers communicate with web servers.</label>
+
+                <label><input type="checkbox" name="q10" value="security">
+                    HTTPS helps keep information secure during transmission.</label>
+
+                <label><input type="checkbox" name="q10" value="status">
+                    Status codes tell us what happened to a request.</label>
+
+                <label><input type="checkbox" name="q10" value="offline">
+                    HTTP allows every website to work without internet.</label>
+            </fieldset>
+
+            <!-- Quiz buttons -->
+
+            <div class="quiz-buttons">
+                <button type="submit" id="submitQuiz">Submit Quiz</button>
+                <button type="button" id="resetQuiz">Retake Quiz</button>
+            </div>
+
+        </form>
+
+        <!-- Quiz results appear here -->
+        <section id="results" hidden></section>
+    </main>
+
+    <footer>
+        <p>Created by Emediong Unah</p>
+        <p>
+            <a href="https://ksuweb.github.io/IT3203/">
+                IT 3203 Web Development Class Project
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

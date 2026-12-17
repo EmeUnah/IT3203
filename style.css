@@ -170,3 +170,180 @@ figcaption {
         padding: 15px;
     }
 }
+
+/* Milestone 2 - Quiz Styling */
+
+/* Countdown timer */
+#timer {
+    background-color: #183153;
+    color: white;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Timer warning during the final minute */
+#timer.timer-warning {
+    background-color: #b91c1c;
+}
+
+/* Individual question containers */
+.question {
+    background-color: white;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    min-width: 0;
+}
+
+/* Question headings */
+.question legend {
+    color: #183153;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+/* Answer choices */
+.question label {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Highlight answer choices on hover */
+.question label:hover {
+    background-color: #e8eff7;
+}
+
+/* Radio buttons and checkboxes */
+.question input[type="radio"],
+.question input[type="checkbox"] {
+    accent-color: #285680;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Fill-in-the-blank answer boxes */
+.question input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #aab7c4;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Quiz button layout */
+.quiz-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+/* Submit and retake buttons */
+.quiz-buttons button {
+    background-color: #183153;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quiz-buttons button:hover {
+    background-color: #285680;
+}
+
+/* Retake button */
+#resetQuiz {
+    background-color: #526477;
+}
+
+#resetQuiz:hover {
+    background-color: #374151;
+}
+
+/* Disabled submit button */
+.quiz-buttons button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* Keyboard accessibility */
+.question input:focus-visible,
+.quiz-buttons button:focus-visible {
+    outline: 3px solid #285680;
+    outline-offset: 3px;
+}
+
+/* Results section */
+#results {
+    margin-top: 30px;
+}
+
+#results[hidden] {
+    display: none;
+}
+
+/* Overall score */
+.result-summary {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.result-summary h3 {
+    font-size: 28px;
+}
+
+/* Individual question feedback */
+.question-result {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+/* Correct answers and passing results */
+.correct {
+    background-color: #e8f5e9;
+    border-left: 5px solid #2e7d32;
+    color: #1b5e20;
+}
+
+/* Incorrect answers and failing results */
+.incorrect {
+    background-color: #ffebee;
+    border-left: 5px solid #c62828;
+    color: #8b1a1a;
+}
+
+/* Mobile-friendly quiz layout */
+@media (max-width: 600px) {
+    .question {
+        padding: 15px;
+    }
+
+    .question legend {
+        font-size: 16px;
+    }
+
+    .quiz-buttons {
+        flex-direction: column;
+    }
+
+    .quiz-buttons button {
+        width: 100%;
+    }
+}
